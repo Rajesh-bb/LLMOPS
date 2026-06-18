@@ -9,6 +9,6 @@ wheels/
 # Virtual environments
 .venv
 .env
-*faiss_index
-*logs
-*data
+*my_app_backend/faiss_index
+*my_app_backend/logs
+*my_app_backend/data
